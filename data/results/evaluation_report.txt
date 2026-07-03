@@ -1,0 +1,19 @@
+
+OVERALL PERFORMANCE:
+-------------------
+Total Problems:      25
+Correct Answers:     10
+Accuracy:            40.00%
+
+SYSTEM-LEVEL METRICS:
+---------------------
+Improvement Rate:    8.0% (2 problems improved)
+Consensus Rate:      12.0% (3 problems with full agreement)
+Judge Accuracy:      36.4% (when solvers disagreed)
+
+COMPARISON TO BASELINES:
+------------------------
+(To be filled after running baseline experiments)
+- Single LLM:        TBD
+- Simple Voting:     TBD  
+- Debate System:     40.00%
